@@ -1,0 +1,30 @@
+{
+  "name": "@zhxlearn.com/commit",
+  "version": "0.0.0",
+  "description": "> TODO: description",
+  "author": "zenghanxiao <zengxiao505685546@qq.com>",
+  "homepage": "",
+  "license": "ISC",
+  "main": "lib/index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "__tests__"
+  },
+  "files": [
+    "lib"
+  ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org"
+  },
+  "scripts": {
+    "test": "node ./__tests__/commit.test.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "@zhxlearn.com/command": "^0.0.0",
+    "@zhxlearn.com/utils": "^0.0.0",
+    "fs-extra": "^11.3.0",
+    "semver": "^7.7.1",
+    "simple-git": "^3.27.0"
+  }
+}

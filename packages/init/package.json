@@ -1,0 +1,33 @@
+{
+  "name": "@zhxlearn.com/init",
+  "version": "0.0.0",
+  "description": "init command",
+  "author": "zenghanxiao <zengxiao505685546@qq.com>",
+  "homepage": "",
+  "license": "ISC",
+  "main": "lib/index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "__tests__"
+  },
+  "files": [
+    "lib"
+  ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org"
+  },
+  "scripts": {
+    "test": "node ./__tests__/init.test.js"
+  },
+  "dependencies": {
+    "@zhxlearn.com/command": "^0.0.0",
+    "@zhxlearn.com/utils": "^0.0.0",
+    "ejs": "^3.1.10",
+    "execa": "^9.5.2",
+    "fs-extra": "^11.3.0",
+    "glob": "^11.0.1",
+    "ora": "^8.2.0",
+    "path-exists": "^5.0.0"
+  },
+  "type": "module"
+}
